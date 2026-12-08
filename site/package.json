@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "playwright": "1.65.1",
-    "sharp": "0.35.5"
+    "playwright": "1.65.2",
+    "sharp": "0.35.6"
   },
   "scripts": {
     "test:app-shell-release": "node --test browser/app_shell_release_contract.test.cjs",
